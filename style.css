@@ -1,0 +1,115 @@
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+
+body.light-theme {
+    background: #f4f4f4;
+    color: #333;
+}
+
+body.dark-theme {
+    background: #1e1e1e;
+    color: #eee;
+}
+
+/* Navigation */
+nav {
+    background: #0066cc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    max-width: 400px;
+    margin: auto;
+    border: 1px solid #ddd;
+}
+
+body.dark-theme form {
+    background: #2a2a2a;
+    border-color: #444;
+}
+
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+body.dark-theme input {
+    background: #3a3a3a;
+    color: #fff;
+    border-color: #555;
+}
+
+input[type="submit"] {
+    padding: 8px 15px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+/* Error message */
+.error-message {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+body.dark-theme .error-message {
+    background: #5c1a1a;
+    color: #fff;
+}
+
+/* Headings */
+h2, h3 {
+    color: #0066cc;
+}
+
+body.dark-theme h2,
+body.dark-theme h3 {
+    color: #66b2ff;
+}
+
+.current-theme {
+    margin-top: 20px;
+    padding: 10px;
+    background: #ddd;
+}
+
+body.dark-theme .current-theme {
+    background: #333;
+}
